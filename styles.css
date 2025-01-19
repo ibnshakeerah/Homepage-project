@@ -1,0 +1,112 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;  
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+img {
+    width: 200px;
+}
+
+.hero{
+background-image: url("./images/abuja.jpg");
+background-size: cover;
+overflow: hidden;
+height: 620px;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    margin-top: 250px;
+}
+h1{
+    background-color: #1D3557;;
+    font-size: 35px;
+    color: white;
+    width: 250px;
+    margin-right: auto;
+    margin-left: auto;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+h2{
+    background-color:#457B9D;
+    color: white;
+    width: 320px;
+    font-size:15px;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 0;
+    border-radius: 10px;
+    padding: 3px 10px;
+}
+
+.activities{
+    background-color: #F1FAEE;
+    padding: 20px;
+    height: 500px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.main-activities{
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    width: 1000px;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 45px;
+    
+}
+.section{
+    width: 200px;
+}
+
+h3{
+    font-size: 30px;
+}
+    
+.image{
+   border-radius: 100px;
+}
+.header4{
+   padding: 10px 15px;
+   font-size: large;
+}
+
+.guide{
+  height: 400px;  
+}
+.guide-container{
+    background-color: #1D3557;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   border-radius: 10px;
+   margin: 100px 440px;
+   background-color:#A8DADC;
+   padding: 30px;
+   box-shadow: 0px 15px 10px black;
+}
+.guide-img{
+    border-radius: 10px;
+    margin-right: 6px;
+}
+
+
+
